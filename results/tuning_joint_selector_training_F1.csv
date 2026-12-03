@@ -1,0 +1,17 @@
+data_tail,a_m,log_floor_eps,lambda_multiplier,mean_F1_50_scans
+L-MCP,0.3,0.0,2,0.7024
+L-MCP,0.3,0.0,4,0.2831
+L-MCP,0.3,0.0,8,0.137
+L-MCP,0.6,0.0,0.5,0.9341
+L-MCP,0.6,0.0,1,0.9522
+L-MCP,0.6,0.0,2,0.9206
+L-MCP,0.6,0.0,4,0.6849
+L-MCP,0.6,0.0,8,0.3276
+L-MCP,1.0,0.0,0.5,0.9155
+L-MCP,1.0,0.0,1,0.9452
+L-MCP+log floor,0.6,0.1,1,0.9479
+L-MCP+log floor,0.6,0.1,2,0.9552
+L-MCP+log floor,0.6,0.1,4,0.8382
+L-MCP+log floor,0.6,0.3,1,0.937
+L-MCP+log floor,0.6,0.3,2,0.9524
+L-MCP+log floor,0.6,0.3,4,0.9183
