@@ -23,8 +23,8 @@ pip install -r requirements.txt
 | `experiments/semantickitti/` | Data preparation, parameter selection on training scans (`tune*.py`), held-out runs on sequence 08 (`eval_final*.py`, `eval_seq.py`), untuned-scan check (`eval_untuned.py`); `pilot/` holds the first sequence 00 runs |
 | `experiments/nuscenes/` | Pre-registered protocol (`PROTOCOL.md`), evaluation (`eval_nus.py`), Patchwork++ sensor-height check (`pw_h.py`), figure (`fig_nus.py`) |
 | `experiments/baselines/` | Cloth simulation filter: tuning on training scans and held-out evaluation |
-| `experiments/audit_numbers.py` | Recomputes every number and confidence interval reported in the paper from the per-scan results |
-| `results/` | Per-scan and summary CSVs for every method and split |
+| `experiments/audit_numbers.py` | Recomputes every number and confidence interval reported in the paper from the released per-scan results in `results/`; no data download needed |
+| `results/` | Per-scan results for every method and split (full precision), including per-scan F1 for every training setting, plus summary CSVs |
 
 ## Data
 
@@ -52,7 +52,7 @@ python $REPO/experiments/semantickitti/prepare_semantickitti.py     # links scan
 | Untuned training scans, Appendix B | `python $REPO/experiments/semantickitti/eval_untuned.py 0 1` |
 | CSF baseline | `python $REPO/experiments/baselines/csf_tune.py 0 1`, then `csf_eval.py 0 1 1.5 0.15 1 seq08` and `csf_eval.py 0 1 1.5 0.15 1 nus` |
 | nuScenes, Table 6 and Fig. 10 | `python $REPO/experiments/nuscenes/eval_nus.py 0 1`, `pw_h.py`, `fig_nus.py` |
-| All reported numbers and intervals | `python $REPO/experiments/audit_numbers.py` |
+| All reported numbers and intervals | `python $REPO/experiments/audit_numbers.py` (reads only `results/`, needs no data, runs in about a minute) |
 
 The theory and simulation scripts need no data and run from their own folders, for example `cd experiments/theory && python check2d.py`.
 
